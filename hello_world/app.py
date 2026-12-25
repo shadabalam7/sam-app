@@ -36,7 +36,7 @@ def lambda_handler(event, context):
     return {
         "statusCode": 200,
         "body": json.dumps({
-            "message": "hello my friends",
+            "message": "hello my friends!",
             # "location": ip.text.replace("\n", "")
         }),
     }
